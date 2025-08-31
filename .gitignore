@@ -41,3 +41,4 @@ Thumbs.db
 # Lockfiles (keep pnpm lockfile tracked)
 # package-lock.json
 # yarn.lock
+node_modules/

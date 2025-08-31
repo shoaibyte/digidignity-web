@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/proofs/page": "app/proofs/page.js",
+  "/verify/page": "app/verify/page.js",
+  "/emergency/page": "app/emergency/page.js",
+  "/cross-border/page": "app/cross-border/page.js"
+}

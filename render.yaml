@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: digidignity-frontend
+    env: node
+    plan: free
+    buildCommand: |
+      corepack enable
+      corepack prepare pnpm@latest --activate
+      pnpm install --frozen-lockfile=false
+      pnpm build
+    startCommand: pnpm start
+    autoDeploy: true
+    envVars:
+      - key: NEXT_PUBLIC_RPC_SEPOLIA
+        value: https://rpc.sepolia.org

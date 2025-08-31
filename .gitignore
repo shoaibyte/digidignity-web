@@ -1,44 +1,35 @@
-
-# .gitignore
-```gitignore
-# Node
+# Dependencies
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-*.log
+.pnp
+.pnp.js
 
 # Next.js
 .next/
 out/
-.next-static/
-
-# Build / tooling
-dist/
 build/
-coverage/
+dist/
+
+# Environment variables
+.env*.local
+.env.production
+
+# Vercel
+.vercel
+
+# Misc
+.DS_Store
 *.tsbuildinfo
-.eslintcache
-.cache/
-.tmp/
-.turbo/
-.pnpm-store/
+next-env.d.ts
 
-# Env
-.env*
-!.env.example
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Editors / OS
+# IDE
 .vscode/
 .idea/
-.DS_Store
+
+# OS
 Thumbs.db
-
-# Hosts we don't use for this project
-.vercel/
-
-# Lockfiles (keep pnpm lockfile tracked)
-# package-lock.json
-# yarn.lock
-node_modules/

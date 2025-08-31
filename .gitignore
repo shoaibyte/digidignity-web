@@ -32,4 +32,4 @@ pnpm-debug.log*
 .idea/
 
 # OS
-Thumbs.dbnode_modules/
+Thumbs.db

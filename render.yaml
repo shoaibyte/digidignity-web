@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: digidignity-frontend
+    name: digidignity
     env: node
     plan: free
     buildCommand: |
